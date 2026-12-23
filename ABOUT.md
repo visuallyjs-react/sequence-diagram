@@ -8,6 +8,8 @@ ready: true
 
 Build interactive UML sequence diagrams with draggable participants, editable lifelines, synchronous and asynchronous messages, replies, self-calls, activation bars, combined fragments (alt/else, loop, opt and par), SVG/PNG/JPG export and Mermaid import/export.
 
+> **For coding agents.** This guide explains how the starter works and where to make changes. If you already have it running, jump to [Architecture](#architecture).
+
 ## Architecture
 
 [App](src/App.jsx) creates a VisuallyJs model with `newInstance` and passes it to both `SurfaceComponent` and a `SequenceModel` controller. Refs keep the two objects stable across React renders. The toolbar stores the chosen message type in React state and mirrors it to a ref so the original connection callbacks can read the latest choice.
